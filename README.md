@@ -80,6 +80,3 @@ DiskHarmonyBalancer.exe
 ---
 
 🧡 Created with legacy in mind — for systems that deserve to breathe easy.
-```
-
----
